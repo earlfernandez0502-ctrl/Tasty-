@@ -1,0 +1,225 @@
+/* --------------------------
+   GLOBAL STYLES
+--------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+            url(images/background.jpg) no-repeat center center / cover;
+
+  color: #fff;
+  padding-top: 100px;
+}
+
+/* Link styles */
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: 0.3s;
+}
+
+/* --------------------------
+   NAVBAR
+--------------------------- */
+.navbar {
+  width: 100%;
+  padding: 1rem 3rem;
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0,0,0,0.65);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+  z-index: 999;
+}
+
+.navbar .logo {
+  font-size: 1.7rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #ffca3a;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.navbar a {
+  color: #fff;
+  font-weight: 500;
+  font-size: 1rem;
+  position: relative;
+}
+
+.navbar a::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #ffca3a;
+  transition: width 0.3s ease;
+}
+
+.navbar a:hover::after,
+.navbar .active::after {
+  width: 100%;
+}
+
+.navbar a:hover,
+.navbar .active {
+  color: #ffca3a;
+}
+
+/* --------------------------
+   CONTENT CONTAINERS
+--------------------------- */
+.login-container,
+.shop-container,
+.content-box,
+.contact-container,
+.dashboard-container {
+  background: rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 2.5rem 3rem;
+  border-radius: 18px;
+  width: 65%;
+  max-width: 750px;
+  margin: 2rem auto;
+  text-align: center;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.55);
+}
+
+.content-box h1 {
+  font-size: 2.2rem;
+  color: #ffca3a;
+  margin-bottom: 1rem;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+}
+
+.content-box p {
+  line-height: 1.6;
+  color: #f1f1f1;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+/* --------------------------
+   FORMS
+--------------------------- */
+.input-group {
+  margin-bottom: 1.3rem;
+  text-align: left;
+}
+
+.input-group label {
+  color: #ffca3a;
+  font-weight: 600;
+  margin-bottom: .4rem;
+  display: block;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
+}
+
+.input-group input {
+  width: 100%;
+  padding: 0.8rem;
+  border-radius: 8px;
+  border: 1px solid #bbb;
+  background: rgba(255, 255, 255, 0.9);
+  color: #000;
+  font-weight: 500;
+}
+
+.input-group input:focus {
+  border-color: #ffca3a;
+  outline: none;
+  box-shadow: 0 0 6px #ffca3a;
+}
+
+/* --------------------------
+   BUTTONS
+--------------------------- */
+.btn {
+  margin-top: 1rem;
+  background-color: #ffca3a;
+  color: #000;
+  border: none;
+  padding: 0.9rem 2rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+.btn:hover {
+  background-color: #ffd84d;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.4);
+}
+
+/* --------------------------
+   FOOTER & ERRORS
+--------------------------- */
+.footer-text {
+  margin-top: 1.5rem;
+  color: #ccc;
+}
+
+.footer-text a {
+  color: #ffca3a;
+}
+
+.footer-text a:hover {
+  text-decoration: underline;
+}
+
+.error {
+  margin-top: 1rem;
+  font-size: 0.95rem;
+  color: #ff4d4d;
+  font-weight: 500;
+}
+
+/* --------------------------
+   MENU / ORDER (if any)
+--------------------------- */
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.menu-item input {
+  width: 60px;
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: none;
+  text-align: center;
+  font-weight: 600;
+}
+
+.order-summary {
+  margin-top: 1.5rem;
+  background: rgba(0, 0, 0, 0.45);
+  padding: 1rem;
+  border-radius: 10px;
+  color: #ffca3a;
+  text-align: left;
+}
